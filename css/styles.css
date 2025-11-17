@@ -1,0 +1,41 @@
+.topTitle {
+    background-color: #450101 !important;
+    color: orange;
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F0CBC5;
+}
+
+#submit{
+    display: block;
+    margin: 20px auto;
+    background-color: #44AB33;
+    padding: 10px 10px;
+    border-radius: 10px;
+    color: black;
+    border: 2px solid #12380C
+;
+}
+
+footer {
+    background-color: #450101;
+	font-size: 0.7em;
+    width: 100%;
+    text-align: center;
+	color: orange;
+}
+
+#logo{
+    border: 2px solid orange;
+	border-radius: 15px;
+	width: 120px;
+	height: auto;
+}
